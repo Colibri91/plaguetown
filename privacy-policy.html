@@ -95,8 +95,8 @@ behalf as a data processor.</p>
 <div class="table-wrap">
 <table>
   <tr><th>Event</th><th>What it records</th></tr>
-  <tr><td><code>run_start</code></td><td>A run started: the starting area, the weapon chosen, the game's language</td></tr>
-  <tr><td><code>run_end</code></td><td>A run ended: won, died or quit; how long it lasted; kills; the level reached; how far into the map it got; what ended it (for example the kind of zombie)</td></tr>
+  <tr><td><code>run_start</code></td><td>A run started: the starting area, the weapon chosen, the game's language, the difficulty</td></tr>
+  <tr><td><code>run_end</code></td><td>A run ended: won, died or quit; how long it lasted; kills; the level reached; how far into the map it got; what ended it (for example the kind of zombie); the difficulty</td></tr>
   <tr><td><code>level_up</code></td><td>The level reached</td></tr>
   <tr><td><code>perk_picked</code></td><td>Which perk was picked, and at which rank</td></tr>
   <tr><td><code>weapon_evolved</code></td><td>Which weapon evolved</td></tr>
@@ -104,6 +104,7 @@ behalf as a data processor.</p>
   <tr><td><code>boss_killed</code></td><td>Which boss was killed, and when in the run</td></tr>
   <tr><td><code>ad_rewarded</code></td><td>A rewarded ad was watched through on the end screen, and how much salvage it paid</td></tr>
   <tr><td><code>ad_revived</code></td><td>A rewarded ad was watched through after a death, and how long the run had lasted</td></tr>
+  <tr><td><code>aim_choice</code></td><td>The answer to the first-launch question how to aim: automatic or manual</td></tr>
 </table>
 </div>
 <p>Two settings are recorded as well: the game's language and the kind of controls used
@@ -123,7 +124,7 @@ not be read), Crashlytics records:</p>
   <li>the technical details of the error: the stack trace and log lines written by the game;</li>
   <li>the device model, the Android version, free memory and disk space, whether the device is
     rooted, and the screen orientation;</li>
-  <li>the app version, the part of the map and how long the run had been going;</li>
+  <li>the app version, the part of the map, the difficulty and how long the run had been going;</li>
   <li>a random <strong>Firebase installation ID</strong>, to count how many installations a problem
     affects.</li>
 </ul>
