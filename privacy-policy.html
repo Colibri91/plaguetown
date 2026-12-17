@@ -59,8 +59,8 @@
   <p class="meta">Effective date: 17 December 2026</p>
 </header>
 
-<p>This policy explains what the game <strong>Plaguetown: Last Epidemic</strong> (Android package
-<code>com.terraforgestudios.plaguetown</code>) collects, why, who receives it and what you can do
+<p>This policy explains what the game <strong>Plaguetown: Last Epidemic</strong> (Android package and
+iOS bundle ID <code>com.terraforgestudios.plaguetown</code>) collects, why, who receives it and what you can do
 about it. It describes the game as it is published; if the game starts collecting anything else,
 this page and its date change first.</p>
 
@@ -73,7 +73,9 @@ this page and its date change first.</p>
   <li><strong>Usage statistics and crash reports</strong> (Google Firebase) are sent
     <strong>only if you agree</strong>. The game asks the first time you start it; until you answer,
     and whenever you say no, nothing is sent. You can change your answer at any time under
-    <strong>Settings &gt; Share usage &amp; crash data</strong>.</li>
+    <strong>Settings &gt; Share usage &amp; crash data</strong>. This is the same on Android, iPhone
+    and iPad; on iPhone and iPad, Apple's tracking prompt for the ads is a separate question (see
+    <a href="#ios">iPhone and iPad</a>).</li>
   <li>There is <strong>one kind of ad</strong>, a rewarded video (Google AdMob), and it only plays
     when you tap for it: to get back up once after you die, to double the salvage at the end of a
     run, or for 100 salvage on the main menu (up to five times a day). Nothing else in the game shows ads. Google collects some data to show them; see
@@ -113,20 +115,22 @@ behalf as a data processor.</p>
 <p>Two settings are recorded as well: the game's language and the kind of controls used
 (touchscreen, gamepad or keyboard).</p>
 <p>Google Analytics for Firebase also records some information automatically: when the app was
-first opened, session length, the app version, the device model, the Android version, the device's
+first opened, session length, the app version, the device model, the Android or iOS version, the device's
 language and a coarse country or region worked out from the network connection (not from GPS). It
 identifies the installation with a random <strong>app instance ID</strong>, not with you.</p>
 <p>Our usage statistics <strong>never include the Android advertising ID</strong>: its collection by
 Google Analytics is switched off, and Google's advertising consent signals for Analytics (ad
-storage, ad user data, ad personalisation) are always set to <em>denied</em>.</p>
+storage, ad user data, ad personalisation) are always set to <em>denied</em>. On iPhone and iPad, Google
+Analytics likewise reads neither Apple's advertising identifier (<strong>IDFA</strong>) nor the
+identifier for vendors (<strong>IDFV</strong>).</p>
 
 <h3>Crash reports (Firebase Crashlytics)</h3>
 <p>If the game crashes, or runs into an error it recovers from (for example a save file that could
 not be read), Crashlytics records:</p>
 <ul>
   <li>the technical details of the error: the stack trace and log lines written by the game;</li>
-  <li>the device model, the Android version, free memory and disk space, whether the device is
-    rooted, and the screen orientation;</li>
+  <li>the device model, the Android or iOS version, free memory and disk space, whether the device is
+    rooted or jailbroken, and the screen orientation;</li>
   <li>the app version, the night and the part of the map, the difficulty and how long the run had been going;</li>
   <li>a random <strong>Firebase installation ID</strong>, to count how many installations a problem
     affects.</li>
@@ -253,6 +257,34 @@ information from them. Usage and crash data is only collected if the player agre
 no personal details. The game does not tell Google AdMob that it is directed at children, and ads are
 limited to content rated for teens or below. If you believe a child under 13 has sent us data, write
 to us and we will delete it.</p>
+
+<h2 id="ios">iPhone and iPad</h2>
+<p>The iPhone and iPad version has the same rewarded video ad as the Android version, in the same
+three places, from the same <strong>Google Mobile Ads SDK</strong>, and only when you tap for one.
+It asks the same question about <strong>usage statistics and crash reports</strong> and sends them
+through Google Firebase only if you agree, exactly as described under
+<a href="#analytics">Usage statistics and crash reports</a>; you can change your answer under
+<strong>Settings &gt; Share usage &amp; crash data</strong>. It has no Google Play Games and no rating
+card.</p>
+<p><strong>Consent and tracking.</strong> In the European Economic Area, the United Kingdom and
+Switzerland, Google's consent form appears the first time, as on Android, and you can change your
+choice under <strong>Settings &gt; Ad privacy</strong>. The game may then show a short message from
+Google about how the advertising identifier is used, followed by Apple's <strong>App Tracking
+Transparency</strong> prompt, which asks whether the game may track you across apps and websites
+owned by other companies. If you choose <strong>Allow</strong>, Google may use your device's
+advertising identifier (<strong>IDFA</strong>) to personalise ads and measure them. If you choose
+<strong>Ask App Not to Track</strong>, the IDFA is not available and ads are non-personalised or
+limited; the game works the same either way. You can change this at any time in <em>Settings &gt;
+Privacy &amp; Security &gt; Tracking</em>.</p>
+<p><strong>What Google collects</strong> on iPhone and iPad is what <a href="#ads">Advertising</a>
+describes, except the identifiers: instead of the Android advertising ID and app set ID, the
+<strong>identifier for vendors (IDFV)</strong> and, only if you allowed tracking, the
+<strong>IDFA</strong>. Ad attribution may also use Apple's SKAdNetwork, which reports to ad networks
+without identifying you.</p>
+<p><strong>Data on your device.</strong> The save file and an unfinished run's file stay on the
+device (there is no Android backup or Play Games copy on iOS); like other app data they can be part
+of your device's own iCloud or computer backup, which Apple runs for your Apple account.
+Uninstalling the game removes them.</p>
 
 <h2 id="windows">Other versions</h2>
 <p>The Windows version of the game sends nothing at all.</p>
