@@ -56,7 +56,7 @@
 <header>
   <h1>Privacy Policy: Plaguetown: Last Epidemic</h1>
   <p class="meta">TerraForge Studios &middot; Contact: <a href="mailto:terraforge.mobile@gmail.com">terraforge.mobile@gmail.com</a></p>
-  <p class="meta">Effective date: 24 November 2026</p>
+  <p class="meta">Effective date: 17 December 2026</p>
 </header>
 
 <p>This policy explains what the game <strong>Plaguetown: Last Epidemic</strong> (Android package
@@ -75,8 +75,8 @@ this page and its date change first.</p>
     and whenever you say no, nothing is sent. You can change your answer at any time under
     <strong>Settings &gt; Share usage &amp; crash data</strong>.</li>
   <li>There is <strong>one kind of ad</strong>, a rewarded video (Google AdMob), and it only plays
-    when you tap for it: to get back up once after you die, or to double the salvage at the end of a
-    run. Nothing else in the game shows ads. Google collects some data to show them; see
+    when you tap for it: to get back up once after you die, to double the salvage at the end of a
+    run, or for 100 salvage on the main menu (up to five times a day). Nothing else in the game shows ads. Google collects some data to show them; see
     <a href="#ads">Advertising</a>.</li>
   <li>Your progress is kept in a save file on your device. It can leave the device only through
     Android's own backup to your Google account, or, where Google Play Games is available in the
@@ -95,16 +95,19 @@ behalf as a data processor.</p>
 <div class="table-wrap">
 <table>
   <tr><th>Event</th><th>What it records</th></tr>
-  <tr><td><code>run_start</code></td><td>A run started: the starting area, the weapon chosen, the game's language, the difficulty</td></tr>
-  <tr><td><code>run_end</code></td><td>A run ended: won, died or quit; how long it lasted; kills; the level reached; how far into the map it got; what ended it (for example the kind of zombie); the difficulty</td></tr>
+  <tr><td><code>run_start</code></td><td>A run started: the night, the starting area, the weapon chosen, the game's language, the difficulty</td></tr>
+  <tr><td><code>run_end</code></td><td>A run ended: how long it lasted; kills; the level reached; how far into the map it got; what ended it (surviving until dawn, quitting, or for example the kind of zombie); the difficulty; the night; how many times it was continued after being left unfinished</td></tr>
+  <tr><td><code>run_resume</code></td><td>An unfinished run was continued from the main menu: how far into it, the difficulty and the night</td></tr>
   <tr><td><code>level_up</code></td><td>The level reached</td></tr>
   <tr><td><code>perk_picked</code></td><td>Which perk was picked, and at which rank</td></tr>
   <tr><td><code>weapon_evolved</code></td><td>Which weapon evolved</td></tr>
-  <tr><td><code>zone_opened</code></td><td>Which part of the map opened</td></tr>
-  <tr><td><code>boss_killed</code></td><td>Which boss was killed, and when in the run</td></tr>
+  <tr><td><code>zone_opened</code></td><td>Which part of the map opened, on which night</td></tr>
+  <tr><td><code>boss_killed</code></td><td>Which boss was killed, on which night, and when in the run</td></tr>
   <tr><td><code>ad_rewarded</code></td><td>A rewarded ad was watched through on the end screen, and how much salvage it paid</td></tr>
   <tr><td><code>ad_revived</code></td><td>A rewarded ad was watched through after a death, and how long the run had lasted</td></tr>
-  <tr><td><code>aim_choice</code></td><td>The answer to the first-launch question how to aim: automatic or manual</td></tr>
+  <tr><td><code>ad_menu_salvage</code></td><td>A rewarded ad was watched through on the main menu, the salvage it paid, and which of the day's five it was</td></tr>
+  <tr><td><code>review_requested</code></td><td>The game asked Google Play to offer its rating card: at which moment (after surviving until dawn, or after a new record), after how many runs, on which night. Not whether the card showed or what you did with it: Google Play does not tell the game</td></tr>
+  <tr><td><code>rate_opened</code></td><td><em>Rate the game</em> in Settings opened the game's page in the Play Store (or on the web)</td></tr>
 </table>
 </div>
 <p>Two settings are recorded as well: the game's language and the kind of controls used
@@ -124,7 +127,7 @@ not be read), Crashlytics records:</p>
   <li>the technical details of the error: the stack trace and log lines written by the game;</li>
   <li>the device model, the Android version, free memory and disk space, whether the device is
     rooted, and the screen orientation;</li>
-  <li>the app version, the part of the map, the difficulty and how long the run had been going;</li>
+  <li>the app version, the night and the part of the map, the difficulty and how long the run had been going;</li>
   <li>a random <strong>Firebase installation ID</strong>, to count how many installations a problem
     affects.</li>
 </ul>
@@ -132,8 +135,8 @@ not be read), Crashlytics records:</p>
 <h2 id="ads">Advertising (Google AdMob)</h2>
 <p>The game uses the <strong>Google Mobile Ads SDK (AdMob)</strong>, provided by Google LLC, for one
 kind of ad: a <strong>rewarded video</strong> that you can choose to watch when you die, to get back
-up and carry on (once per run), or on the end-of-run screen, to double the salvage the run paid. Ads
-are only shown when you tap one of those buttons, and are limited to content rated for teens or
+up and carry on (once per run), on the end-of-run screen, to double the salvage the run paid, or on
+the main menu, for 100 salvage (up to five times a day). Ads are only shown when you tap one of those buttons, and are limited to content rated for teens or
 below.</p>
 <p><strong>Consent.</strong> In the European Economic Area, the United Kingdom and Switzerland, the
 game shows <strong>Google's consent form</strong> (Google's User Messaging Platform) when you first
@@ -180,10 +183,20 @@ statistics, and we do not use it for analytics or advertising. To stop, sign out
 don't sign in. To delete your Play Games data, use the Google Play Games app's settings
 (<em>Delete Play Games account &amp; data</em>) or your Google Account's tools.</p>
 
+<h2 id="reviews">Ratings and reviews (Android)</h2>
+<p>Now and then, after a good run, the Android version asks <strong>Google Play</strong> to offer its own rating
+card (Google Play's in-app review). Google Play decides whether the card appears; if you rate the
+game or write a review there, that goes to Google Play under your Google account and Google's
+terms, and is published on the game's store page like any other review. The game never sees your
+rating, your review or whether you left one. <strong>Settings &gt; Rate the game</strong> simply opens the game's
+page in the Play Store. The game keeps on the device only how many times it has asked, and when.</p>
+
 <h2 id="device">Data stored on your device</h2>
-<p>The game keeps one save file on your device: settings, records, progress, earned achievements and
-your answer to the question about usage and crash data. Google's consent form keeps your ad choices
-on the device too, in its own storage. We never receive either.</p>
+<p>The game keeps one save file on your device: settings, records, progress, earned achievements,
+your answer to the question about usage and crash data, and how often and when it last asked Google Play for its rating card. While a run is unfinished it keeps a second
+file beside it with that run's state, so the run can be continued; that file is deleted when the run
+is continued or ends, and never leaves the device. Google's consent form keeps your ad choices on the
+device too, in its own storage. We never receive any of these.</p>
 <p>The save file leaves the device in only two ways, both under your control:</p>
 <ul>
   <li><strong>Android Auto Backup</strong>: Android's own backup of the app to your Google account takes
@@ -251,7 +264,7 @@ the game where the law requires it.</p>
 <h2 id="contact">Contact</h2>
 <p>TerraForge Studios &middot; <a href="mailto:terraforge.mobile@gmail.com">terraforge.mobile@gmail.com</a></p>
 
-<footer>Plaguetown: Last Epidemic &middot; Privacy Policy &middot; Effective 24 November 2026</footer>
+<footer>Plaguetown: Last Epidemic &middot; Privacy Policy &middot; Effective 17 December 2026</footer>
 </main>
 </body>
 </html>
